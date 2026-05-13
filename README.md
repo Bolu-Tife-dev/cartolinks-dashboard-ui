@@ -16,7 +16,7 @@ The UI presents a suite of AI-powered creative tools (image generation, video, e
 
 ## 🔗 Live Demo
 
-https://your-vercel-link.vercel.app
+https://cartolinks-dashboard-ui.vercel.app/
 
 ---
 
