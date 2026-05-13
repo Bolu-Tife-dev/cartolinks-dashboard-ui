@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0e0e0e;
+  --surface: #1a1a1a;
+  --card: #1e1e1e;
+  --border: #2a2a2a;
+  --muted: #3a3a3a;
+  --text: #e8e8e8;
+  --subtext: #888888;
+  --accent: #6366f1;
+}
+
+.light {
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --card: #f0f0f0;
+  --border: #e0e0e0;
+  --muted: #cccccc;
+  --text: #111111;
+  --subtext: #666666;
+  --accent: #4f46e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--muted);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--subtext);
+}
+
+/* Carousel scroll hide */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-surface {
+    background-color: var(--surface);
+  }
+
+  .bg-card {
+    background-color: var(--card);
+  }
+
+  .border-subtle {
+    border-color: var(--border);
+  }
+
+  .text-primary {
+    color: var(--text);
+  }
+
+  .text-muted {
+    color: var(--subtext);
+  }
+}
